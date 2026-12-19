@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'page_settingTAfqNO.ui'
+## Form generated from reading UI file 'page_settingIhhpKD.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.0
+## Created by: Qt User Interface Compiler version 6.11.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,7 +25,7 @@ class Ui_Form(object):
     def setupUi(self, Form):
         if not Form.objectName():
             Form.setObjectName(u"Form")
-        Form.resize(240, 228)
+        Form.resize(227, 221)
         self.verticalLayout = QVBoxLayout(Form)
         self.verticalLayout.setSpacing(0)
         self.verticalLayout.setObjectName(u"verticalLayout")
@@ -43,11 +43,11 @@ class Ui_Form(object):
         self.scrollArea.setWidgetResizable(True)
         self.scrollAreaWidgetContents = QWidget()
         self.scrollAreaWidgetContents.setObjectName(u"scrollAreaWidgetContents")
-        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 221, 763))
+        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 208, 1005))
         self.verticalLayout_2 = QVBoxLayout(self.scrollAreaWidgetContents)
         self.verticalLayout_2.setSpacing(3)
         self.verticalLayout_2.setObjectName(u"verticalLayout_2")
-        self.verticalLayout_2.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout_2.setContentsMargins(3, 3, 3, 3)
         self.radioButton_mode1_test = QRadioButton(self.scrollAreaWidgetContents)
         self.buttonGroup = QButtonGroup(Form)
         self.buttonGroup.setObjectName(u"buttonGroup")
@@ -148,54 +148,60 @@ class Ui_Form(object):
         self.verticalLayout_3 = QVBoxLayout(self.widget_test)
         self.verticalLayout_3.setObjectName(u"verticalLayout_3")
         self.verticalLayout_3.setContentsMargins(0, 0, 0, 0)
-        self.checkBox_write_filename = QCheckBox(self.widget_test)
-        self.checkBox_write_filename.setObjectName(u"checkBox_write_filename")
+        self.checkBox_write_filename_t = QCheckBox(self.widget_test)
+        self.checkBox_write_filename_t.setObjectName(u"checkBox_write_filename_t")
 
-        self.verticalLayout_3.addWidget(self.checkBox_write_filename)
+        self.verticalLayout_3.addWidget(self.checkBox_write_filename_t)
 
-        self.label_4 = QLabel(self.widget_test)
+        self.widget_write_filename = QWidget(self.widget_test)
+        self.widget_write_filename.setObjectName(u"widget_write_filename")
+        self.verticalLayout_9 = QVBoxLayout(self.widget_write_filename)
+        self.verticalLayout_9.setSpacing(3)
+        self.verticalLayout_9.setObjectName(u"verticalLayout_9")
+        self.verticalLayout_9.setContentsMargins(20, 0, 0, 0)
+        self.label_4 = QLabel(self.widget_write_filename)
         self.label_4.setObjectName(u"label_4")
 
-        self.verticalLayout_3.addWidget(self.label_4)
+        self.verticalLayout_9.addWidget(self.label_4)
 
         self.horizontalLayout_4 = QHBoxLayout()
         self.horizontalLayout_4.setObjectName(u"horizontalLayout_4")
-        self.label_2 = QLabel(self.widget_test)
+        self.label_2 = QLabel(self.widget_write_filename)
         self.label_2.setObjectName(u"label_2")
 
         self.horizontalLayout_4.addWidget(self.label_2)
 
-        self.lineEdit_left_word = QLineEdit(self.widget_test)
+        self.lineEdit_left_word = QLineEdit(self.widget_write_filename)
         self.lineEdit_left_word.setObjectName(u"lineEdit_left_word")
 
         self.horizontalLayout_4.addWidget(self.lineEdit_left_word)
 
 
-        self.verticalLayout_3.addLayout(self.horizontalLayout_4)
+        self.verticalLayout_9.addLayout(self.horizontalLayout_4)
 
         self.horizontalLayout_5 = QHBoxLayout()
         self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
-        self.label_3 = QLabel(self.widget_test)
+        self.label_3 = QLabel(self.widget_write_filename)
         self.label_3.setObjectName(u"label_3")
 
         self.horizontalLayout_5.addWidget(self.label_3)
 
-        self.lineEdit_right_word = QLineEdit(self.widget_test)
+        self.lineEdit_right_word = QLineEdit(self.widget_write_filename)
         self.lineEdit_right_word.setObjectName(u"lineEdit_right_word")
 
         self.horizontalLayout_5.addWidget(self.lineEdit_right_word)
 
 
-        self.verticalLayout_3.addLayout(self.horizontalLayout_5)
+        self.verticalLayout_9.addLayout(self.horizontalLayout_5)
 
         self.horizontalLayout_6 = QHBoxLayout()
         self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
-        self.label_5 = QLabel(self.widget_test)
+        self.label_5 = QLabel(self.widget_write_filename)
         self.label_5.setObjectName(u"label_5")
 
         self.horizontalLayout_6.addWidget(self.label_5)
 
-        self.comboBox_pw_position = QComboBox(self.widget_test)
+        self.comboBox_pw_position = QComboBox(self.widget_write_filename)
         self.comboBox_pw_position.addItem("")
         self.comboBox_pw_position.addItem("")
         self.comboBox_pw_position.setObjectName(u"comboBox_pw_position")
@@ -203,22 +209,25 @@ class Ui_Form(object):
         self.horizontalLayout_6.addWidget(self.comboBox_pw_position)
 
 
-        self.verticalLayout_3.addLayout(self.horizontalLayout_6)
+        self.verticalLayout_9.addLayout(self.horizontalLayout_6)
 
         self.verticalLayout_5 = QVBoxLayout()
         self.verticalLayout_5.setObjectName(u"verticalLayout_5")
-        self.label_6 = QLabel(self.widget_test)
+        self.label_6 = QLabel(self.widget_write_filename)
         self.label_6.setObjectName(u"label_6")
 
         self.verticalLayout_5.addWidget(self.label_6)
 
-        self.label_preview_filename = QLabel(self.widget_test)
+        self.label_preview_filename = QLabel(self.widget_write_filename)
         self.label_preview_filename.setObjectName(u"label_preview_filename")
 
         self.verticalLayout_5.addWidget(self.label_preview_filename)
 
 
-        self.verticalLayout_3.addLayout(self.verticalLayout_5)
+        self.verticalLayout_9.addLayout(self.verticalLayout_5)
+
+
+        self.verticalLayout_3.addWidget(self.widget_write_filename)
 
 
         self.verticalLayout_2.addWidget(self.widget_test)
@@ -251,15 +260,149 @@ class Ui_Form(object):
 
         self.verticalLayout_4.addWidget(self.line_5)
 
-        self.checkBox_delete_origin = QCheckBox(self.widget_extract)
-        self.checkBox_delete_origin.setObjectName(u"checkBox_delete_origin")
-
-        self.verticalLayout_4.addWidget(self.checkBox_delete_origin)
-
         self.checkBox_recursive_extract = QCheckBox(self.widget_extract)
         self.checkBox_recursive_extract.setObjectName(u"checkBox_recursive_extract")
 
         self.verticalLayout_4.addWidget(self.checkBox_recursive_extract)
+
+        self.label_14 = QLabel(self.widget_extract)
+        self.label_14.setObjectName(u"label_14")
+
+        self.verticalLayout_4.addWidget(self.label_14)
+
+        self.widget_process_file_after_extract_success = QWidget(self.widget_extract)
+        self.widget_process_file_after_extract_success.setObjectName(u"widget_process_file_after_extract_success")
+        self.verticalLayout_10 = QVBoxLayout(self.widget_process_file_after_extract_success)
+        self.verticalLayout_10.setSpacing(3)
+        self.verticalLayout_10.setObjectName(u"verticalLayout_10")
+        self.verticalLayout_10.setContentsMargins(20, 0, 0, 0)
+        self.radioButton_delete_origin = QRadioButton(self.widget_process_file_after_extract_success)
+        self.radioButton_delete_origin.setObjectName(u"radioButton_delete_origin")
+
+        self.verticalLayout_10.addWidget(self.radioButton_delete_origin)
+
+        self.radioButton_move_origin_file_after_success = QRadioButton(self.widget_process_file_after_extract_success)
+        self.radioButton_move_origin_file_after_success.setObjectName(u"radioButton_move_origin_file_after_success")
+
+        self.verticalLayout_10.addWidget(self.radioButton_move_origin_file_after_success)
+
+        self.lineEdit_move_origin_file_after_success = QLineEdit(self.widget_process_file_after_extract_success)
+        self.lineEdit_move_origin_file_after_success.setObjectName(u"lineEdit_move_origin_file_after_success")
+
+        self.verticalLayout_10.addWidget(self.lineEdit_move_origin_file_after_success)
+
+        self.radioButton_write_filename_e = QRadioButton(self.widget_process_file_after_extract_success)
+        self.radioButton_write_filename_e.setObjectName(u"radioButton_write_filename_e")
+
+        self.verticalLayout_10.addWidget(self.radioButton_write_filename_e)
+
+        self.radioButton_insert_char_to_filename_after_success = QRadioButton(self.widget_process_file_after_extract_success)
+        self.radioButton_insert_char_to_filename_after_success.setObjectName(u"radioButton_insert_char_to_filename_after_success")
+
+        self.verticalLayout_10.addWidget(self.radioButton_insert_char_to_filename_after_success)
+
+        self.widget_insert_char_to_filename_after_success = QWidget(self.widget_process_file_after_extract_success)
+        self.widget_insert_char_to_filename_after_success.setObjectName(u"widget_insert_char_to_filename_after_success")
+        self.horizontalLayout_12 = QHBoxLayout(self.widget_insert_char_to_filename_after_success)
+        self.horizontalLayout_12.setSpacing(3)
+        self.horizontalLayout_12.setObjectName(u"horizontalLayout_12")
+        self.horizontalLayout_12.setContentsMargins(0, 0, 0, 0)
+        self.label_11 = QLabel(self.widget_insert_char_to_filename_after_success)
+        self.label_11.setObjectName(u"label_11")
+
+        self.horizontalLayout_12.addWidget(self.label_11)
+
+        self.comboBox_insert_char_to_filename_after_success_position = QComboBox(self.widget_insert_char_to_filename_after_success)
+        self.comboBox_insert_char_to_filename_after_success_position.addItem("")
+        self.comboBox_insert_char_to_filename_after_success_position.addItem("")
+        self.comboBox_insert_char_to_filename_after_success_position.setObjectName(u"comboBox_insert_char_to_filename_after_success_position")
+
+        self.horizontalLayout_12.addWidget(self.comboBox_insert_char_to_filename_after_success_position)
+
+        self.label_10 = QLabel(self.widget_insert_char_to_filename_after_success)
+        self.label_10.setObjectName(u"label_10")
+
+        self.horizontalLayout_12.addWidget(self.label_10)
+
+        self.lineEdit_insert_char_to_filename_after_success_char = QLineEdit(self.widget_insert_char_to_filename_after_success)
+        self.lineEdit_insert_char_to_filename_after_success_char.setObjectName(u"lineEdit_insert_char_to_filename_after_success_char")
+
+        self.horizontalLayout_12.addWidget(self.lineEdit_insert_char_to_filename_after_success_char)
+
+        self.horizontalLayout_12.setStretch(3, 1)
+
+        self.verticalLayout_10.addWidget(self.widget_insert_char_to_filename_after_success)
+
+
+        self.verticalLayout_4.addWidget(self.widget_process_file_after_extract_success)
+
+        self.label_15 = QLabel(self.widget_extract)
+        self.label_15.setObjectName(u"label_15")
+
+        self.verticalLayout_4.addWidget(self.label_15)
+
+        self.widget_process_file_after_extract_failure = QWidget(self.widget_extract)
+        self.widget_process_file_after_extract_failure.setObjectName(u"widget_process_file_after_extract_failure")
+        self.verticalLayout_11 = QVBoxLayout(self.widget_process_file_after_extract_failure)
+        self.verticalLayout_11.setSpacing(3)
+        self.verticalLayout_11.setObjectName(u"verticalLayout_11")
+        self.verticalLayout_11.setContentsMargins(20, 0, 0, 0)
+        self.radioButton_move_origin_file_after_failure = QRadioButton(self.widget_process_file_after_extract_failure)
+        self.radioButton_move_origin_file_after_failure.setObjectName(u"radioButton_move_origin_file_after_failure")
+
+        self.verticalLayout_11.addWidget(self.radioButton_move_origin_file_after_failure)
+
+        self.lineEdit_move_origin_file_after_failure = QLineEdit(self.widget_process_file_after_extract_failure)
+        self.lineEdit_move_origin_file_after_failure.setObjectName(u"lineEdit_move_origin_file_after_failure")
+
+        self.verticalLayout_11.addWidget(self.lineEdit_move_origin_file_after_failure)
+
+        self.radioButton_insert_char_to_filename_after_failure = QRadioButton(self.widget_process_file_after_extract_failure)
+        self.radioButton_insert_char_to_filename_after_failure.setObjectName(u"radioButton_insert_char_to_filename_after_failure")
+
+        self.verticalLayout_11.addWidget(self.radioButton_insert_char_to_filename_after_failure)
+
+        self.widget_insert_char_to_filename_after_failure = QWidget(self.widget_process_file_after_extract_failure)
+        self.widget_insert_char_to_filename_after_failure.setObjectName(u"widget_insert_char_to_filename_after_failure")
+        self.horizontalLayout_10 = QHBoxLayout(self.widget_insert_char_to_filename_after_failure)
+        self.horizontalLayout_10.setSpacing(3)
+        self.horizontalLayout_10.setObjectName(u"horizontalLayout_10")
+        self.horizontalLayout_10.setContentsMargins(0, 0, 0, 0)
+        self.label_12 = QLabel(self.widget_insert_char_to_filename_after_failure)
+        self.label_12.setObjectName(u"label_12")
+
+        self.horizontalLayout_10.addWidget(self.label_12)
+
+        self.comboBox_insert_char_to_filename_after_failure_position = QComboBox(self.widget_insert_char_to_filename_after_failure)
+        self.comboBox_insert_char_to_filename_after_failure_position.addItem("")
+        self.comboBox_insert_char_to_filename_after_failure_position.addItem("")
+        self.comboBox_insert_char_to_filename_after_failure_position.setObjectName(u"comboBox_insert_char_to_filename_after_failure_position")
+
+        self.horizontalLayout_10.addWidget(self.comboBox_insert_char_to_filename_after_failure_position)
+
+        self.label_13 = QLabel(self.widget_insert_char_to_filename_after_failure)
+        self.label_13.setObjectName(u"label_13")
+
+        self.horizontalLayout_10.addWidget(self.label_13)
+
+        self.lineEdit_insert_char_to_filename_after_failure_char = QLineEdit(self.widget_insert_char_to_filename_after_failure)
+        self.lineEdit_insert_char_to_filename_after_failure_char.setObjectName(u"lineEdit_insert_char_to_filename_after_failure_char")
+
+        self.horizontalLayout_10.addWidget(self.lineEdit_insert_char_to_filename_after_failure_char)
+
+        self.horizontalLayout_10.setStretch(3, 1)
+
+        self.verticalLayout_11.addWidget(self.widget_insert_char_to_filename_after_failure)
+
+
+        self.verticalLayout_4.addWidget(self.widget_process_file_after_extract_failure)
+
+        self.line_7 = QFrame(self.widget_extract)
+        self.line_7.setObjectName(u"line_7")
+        self.line_7.setFrameShape(QFrame.Shape.HLine)
+        self.line_7.setFrameShadow(QFrame.Shadow.Sunken)
+
+        self.verticalLayout_4.addWidget(self.line_7)
 
         self.horizontalLayout = QHBoxLayout()
         self.horizontalLayout.setObjectName(u"horizontalLayout")
@@ -486,9 +629,9 @@ class Ui_Form(object):
 #endif // QT_CONFIG(tooltip)
         self.checkBox_read_password_from_filename.setText(QCoreApplication.translate("Form", u"\u5c1d\u8bd5\u4ece\u6587\u4ef6\u540d\u4e2d\u8bfb\u53d6\u5bc6\u7801", None))
 #if QT_CONFIG(tooltip)
-        self.checkBox_write_filename.setToolTip(QCoreApplication.translate("Form", u"\u5982\u679c\u68c0\u7d22\u5230\u6b63\u786e\u7684\u5bc6\u7801\uff0c\u5219\u5c06\u6539\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d\u4e2d", None))
+        self.checkBox_write_filename_t.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u5982\u679c\u68c0\u7d22\u5230\u6b63\u786e\u7684\u5bc6\u7801\uff0c\u5219\u5c06\u8be5\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d\u4e2d</p></body></html>", None))
 #endif // QT_CONFIG(tooltip)
-        self.checkBox_write_filename.setText(QCoreApplication.translate("Form", u"\u5c06\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d", None))
+        self.checkBox_write_filename_t.setText(QCoreApplication.translate("Form", u"\u5c06\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d", None))
         self.label_4.setText(QCoreApplication.translate("Form", u"\u5bc6\u7801\u6587\u672c\u683c\u5f0f:", None))
         self.label_2.setText(QCoreApplication.translate("Form", u"\u5bc6\u7801\u5de6\u4fa7\u5b57\u7b26:", None))
 #if QT_CONFIG(tooltip)
@@ -499,11 +642,11 @@ class Ui_Form(object):
         self.lineEdit_right_word.setToolTip(QCoreApplication.translate("Form", u"\u5199\u5165\u6587\u4ef6\u540d\u65f6\u6dfb\u52a0\u5728\u53f3\u4fa7\u7684\u5b57\u7b26", None))
 #endif // QT_CONFIG(tooltip)
         self.label_5.setText(QCoreApplication.translate("Form", u"\u5bc6\u7801\u4f4d\u7f6e:", None))
-        self.comboBox_pw_position.setItemText(0, QCoreApplication.translate("Form", u"\u6700\u5de6\u7aef", None))
-        self.comboBox_pw_position.setItemText(1, QCoreApplication.translate("Form", u"\u6700\u53f3\u7aef", None))
+        self.comboBox_pw_position.setItemText(0, QCoreApplication.translate("Form", u"\u5de6\u7aef", None))
+        self.comboBox_pw_position.setItemText(1, QCoreApplication.translate("Form", u"\u53f3\u7aef", None))
 
 #if QT_CONFIG(tooltip)
-        self.comboBox_pw_position.setToolTip(QCoreApplication.translate("Form", u"\u5199\u5165\u7684\u4f4d\u7f6e\uff0c\u5199\u5165\u5728\u6700\u5de6\u7aef\u6216\u8005\u6700\u53f3\u7aef", None))
+        self.comboBox_pw_position.setToolTip(QCoreApplication.translate("Form", u"\u5199\u5165\u7684\u4f4d\u7f6e\uff0c\u5199\u5165\u5728\u5de6\u7aef\u6216\u8005\u53f3\u7aef", None))
 #endif // QT_CONFIG(tooltip)
         self.label_6.setText(QCoreApplication.translate("Form", u"\u6587\u4ef6\u540d\u9884\u89c8:", None))
         self.label_preview_filename.setText(QCoreApplication.translate("Form", u"\u6587\u4ef6\u540d\u793a\u4f8b", None))
@@ -520,13 +663,45 @@ class Ui_Form(object):
 #endif // QT_CONFIG(tooltip)
         self.radioButton_mode2_extract_same_folder.setText(QCoreApplication.translate("Form", u"\u89e3\u538b\u5230\u540c\u540d\u76ee\u5f55", None))
 #if QT_CONFIG(tooltip)
-        self.checkBox_delete_origin.setToolTip(QCoreApplication.translate("Form", u"\u6210\u529f\u89e3\u538b\u540e\u5220\u9664\u6e90\u6587\u4ef6", None))
-#endif // QT_CONFIG(tooltip)
-        self.checkBox_delete_origin.setText(QCoreApplication.translate("Form", u"\u89e3\u538b\u540e\u5220\u9664\u539f\u6587\u4ef6", None))
-#if QT_CONFIG(tooltip)
         self.checkBox_recursive_extract.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u5d4c\u5957\u7684\u538b\u7f29\u6587\u4ef6\uff0c\u76f4\u5230\u89e3\u538b\u7ed3\u679c\u4e2d\u4e0d\u5b58\u5728\u538b\u7f29\u6587\u4ef6\u3002</p><p>\u5b9e\u73b0\u65b9\u6cd5\uff1a\u5bf9\u89e3\u538b\u7684\u7ed3\u679c\u8fdb\u884c\u518d\u4e00\u6b21\u7684\u89e3\u538b\u3002</p></body></html>", None))
 #endif // QT_CONFIG(tooltip)
         self.checkBox_recursive_extract.setText(QCoreApplication.translate("Form", u"\u9012\u5f52\u89e3\u538b\u5d4c\u5957\u538b\u7f29\u5305", None))
+        self.label_14.setText(QCoreApplication.translate("Form", u" \u89e3\u538b\u6210\u529f\u540e\u7684\u6e90\u6587\u4ef6\u64cd\u4f5c", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_delete_origin.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u6210\u529f\u540e\uff0c\u5220\u9664\u538b\u7f29\u6587\u4ef6</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_delete_origin.setText(QCoreApplication.translate("Form", u"\u5220\u9664\u6e90\u6587\u4ef6", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_move_origin_file_after_success.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u6210\u529f\u540e\uff0c\u5c06\u538b\u7f29\u6587\u4ef6\u79fb\u52a8\u5230\u6307\u5b9a\u76ee\u5f55</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_move_origin_file_after_success.setText(QCoreApplication.translate("Form", u"\u79fb\u52a8\u5230\u6307\u5b9a\u8def\u5f84", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_write_filename_e.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u6210\u529f\u540e\uff0c\u5c06\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d\u4e2d</p><p>\u4f4d\u7f6e\u3001\u5b57\u7b26\u7b49\u76f8\u5173\u53c2\u6570\u4f7f\u7528\u201c\u6d4b\u8bd5\u6a21\u5f0f\u201d\u7684\u8bbe\u7f6e\u9879</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_write_filename_e.setText(QCoreApplication.translate("Form", u"\u5c06\u5bc6\u7801\u5199\u5165\u6587\u4ef6\u540d", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_insert_char_to_filename_after_success.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u6210\u529f\u540e\uff0c\u5411\u538b\u7f29\u6587\u4ef6\u6587\u4ef6\u540d\u4e2d\u63d2\u5165\u6307\u5b9a\u7684\u5b57\u7b26</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_insert_char_to_filename_after_success.setText(QCoreApplication.translate("Form", u"\u5411\u6587\u4ef6\u540d\u4e2d\u6dfb\u52a0\u6307\u5b9a\u6587\u672c", None))
+        self.label_11.setText(QCoreApplication.translate("Form", u"\u5728", None))
+        self.comboBox_insert_char_to_filename_after_success_position.setItemText(0, QCoreApplication.translate("Form", u"\u5de6\u7aef", None))
+        self.comboBox_insert_char_to_filename_after_success_position.setItemText(1, QCoreApplication.translate("Form", u"\u53f3\u7aef", None))
+
+        self.label_10.setText(QCoreApplication.translate("Form", u"\u6dfb\u52a0", None))
+        self.label_15.setText(QCoreApplication.translate("Form", u" \u89e3\u538b\u5931\u8d25\u540e\u7684\u6e90\u6587\u4ef6\u64cd\u4f5c", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_move_origin_file_after_failure.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u5931\u8d25\u540e\uff0c\u5c06\u538b\u7f29\u6587\u4ef6\u79fb\u52a8\u5230\u6307\u5b9a\u76ee\u5f55</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_move_origin_file_after_failure.setText(QCoreApplication.translate("Form", u"\u79fb\u52a8\u5230\u6307\u5b9a\u8def\u5f84", None))
+#if QT_CONFIG(tooltip)
+        self.radioButton_insert_char_to_filename_after_failure.setToolTip(QCoreApplication.translate("Form", u"<html><head/><body><p>\u89e3\u538b\u5931\u8d25\u540e\uff0c\u5411\u538b\u7f29\u6587\u4ef6\u6587\u4ef6\u540d\u4e2d\u63d2\u5165\u6307\u5b9a\u7684\u5b57\u7b26</p></body></html>", None))
+#endif // QT_CONFIG(tooltip)
+        self.radioButton_insert_char_to_filename_after_failure.setText(QCoreApplication.translate("Form", u"\u5411\u6587\u4ef6\u540d\u4e2d\u6dfb\u52a0\u6307\u5b9a\u6587\u672c", None))
+        self.label_12.setText(QCoreApplication.translate("Form", u"\u5728", None))
+        self.comboBox_insert_char_to_filename_after_failure_position.setItemText(0, QCoreApplication.translate("Form", u"\u5de6\u7aef", None))
+        self.comboBox_insert_char_to_filename_after_failure_position.setItemText(1, QCoreApplication.translate("Form", u"\u53f3\u7aef", None))
+
+        self.label_13.setText(QCoreApplication.translate("Form", u"\u6dfb\u52a0", None))
         self.label.setText(QCoreApplication.translate("Form", u"\u8986\u76d6\u6a21\u5f0f", None))
         self.comboBox_cover_file.setItemText(0, QCoreApplication.translate("Form", u"\u8986\u76d6\u91cd\u590d\u6587\u4ef6", None))
         self.comboBox_cover_file.setItemText(1, QCoreApplication.translate("Form", u"\u8df3\u8fc7\u91cd\u590d\u6587\u4ef6", None))
@@ -572,7 +747,7 @@ class Ui_Form(object):
 "\u7f16\u5199\u89c4\u5219\u65f6\u4f7f\u7528\u6b63\u5219\u8868\u8fbe\u5f0f\u3002\n"
 "\u4e00\u4e2a\u89c4\u5219\u5360\u4e00\u884c\u3002", None))
         self.pushButton_return_1.setText(QCoreApplication.translate("Form", u"\u8fd4\u56de", None))
-        self.label_9.setText(QCoreApplication.translate("Form", u"\u9ed1\u540d\u5355\u89c4\u5219\n"
+        self.label_9.setText(QCoreApplication.translate("Form", u"\u767d\u540d\u5355\u89c4\u5219\n"
 "\u6ce8\u610f\uff1a\n"
 "\u7f16\u5199\u89c4\u5219\u65f6\u4f7f\u7528\u6b63\u5219\u8868\u8fbe\u5f0f\u3002\n"
 "\u4e00\u4e2a\u89c4\u5219\u5360\u4e00\u884c\u3002", None))

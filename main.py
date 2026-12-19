@@ -1,83 +1,71 @@
+"""OnlyUnzip 程序入口：解析命令行参数并启动界面。"""
+
+from __future__ import annotations
+
 import os
 import sys
+from collections.abc import Sequence
+from typing import cast
 
-import lzytools
+from PySide6.QtCore import QTimer
 from PySide6.QtGui import QFont
-from PySide6.QtWidgets import QApplication, QMessageBox
+from PySide6.QtWidgets import QApplication
 
+from common.hang_watchdog import HangWatchdog
 from components import window
+from components.page_about.viewer import VERSION
 
-paths_cmd = []  # 通过命令行或者程序直接打开的文件路径
-try:  # 提取路径
-    cmd_args = sys.argv[1:]
-    _folder = os.getcwd()
-    for i in cmd_args:
-        if os.path.isabs(i):  # 如果是绝对路径，则直接添加
-            paths_cmd.append(i)
-        else:  # 如果是相对路径，则添加程序路径头
-            paths_cmd.append(os.path.normpath(os.path.join(_folder, i)))
-except IndexError:
-    pass
+APP_NAME = 'OnlyUnzip'
+APP_TITLE = f'{APP_NAME} {VERSION}'
 
 
-def load_app(paths: list = None):
-    """:param paths: 通过命令行或者程序直接打开的文件路径"""
-    app_ = QApplication()
-    app_.setStyle('Fusion')
-    # 设置白色背景色
-    # palette = QPalette()
-    # palette.setColor(QPalette.Window, QColor(255, 255, 255))
-    # app_.setPalette(palette)
+def parse_cmd_paths(argv: Sequence[str] | None = None) -> list[str]:
+    """把命令行参数解析为绝对路径；相对路径基于启动时的 cwd。"""
+    args = list(sys.argv[1:] if argv is None else argv)
+    cwd = os.getcwd()  # 必须在切换工作目录前取值
+    return [os.path.normpath(os.path.join(cwd, arg)) for arg in args]
 
-    # 设置全局字体
-    font = QFont("Microsoft YaHei", 10)  # 字体名称和大小
-    app_.setFont(font)
+
+def set_working_directory_to_exe_path() -> None:
+    """切换工作目录到程序所在目录，避免拖入/命令行启动时资源路径出错。"""
+    exe_path = os.path.abspath(sys.argv[0] or sys.executable)
+    exe_dir = os.path.dirname(exe_path)
+    if exe_dir:
+        os.chdir(exe_dir)
+
+
+def load_app(paths: Sequence[str] | None = None) -> None:
+    """创建界面并进入事件循环。"""
+    app = cast(QApplication, QApplication.instance() or QApplication([]))
+    app.setStyle('Fusion')
+    app.setFont(QFont('Microsoft YaHei', 10))
 
     presenter = window.get_presenter()
-    viewer = presenter.viewer
-    model = presenter.model
-    presenter.set_default_app_title('OnlyUnzip v2.2.0')
-    viewer.show()
+    presenter.set_default_app_title(APP_TITLE)
+    presenter.viewer.show()
+
+    # 卡死自诊断：主线程长时间无响应时把各线程调用栈写到程序目录，
+    # 便于定位「解压中途白屏」这类现场已经消失的问题。
+    watchdog = HangWatchdog()
+    heartbeat = QTimer()
+    heartbeat.setInterval(500)
+    heartbeat.timeout.connect(watchdog.beat)
+    heartbeat.start()
+    watchdog.start()
+
     if paths:
-        presenter.accept_paths_from_cmd(paths)
-    app_.exec()
+        presenter.accept_paths_from_cmd(list(paths))
+    app.exec()
 
 
-def send_args(path: list):
-    """:param path: 通过命令行或者程序直接打开的文件路径"""
-    presenter = window.get_presenter()
-    presenter.accept_paths_from_cmd(path)
-
-
-def show_dup_info():
-    app_ = QApplication([])
-    messagebox = QMessageBox()
-    messagebox.setText('OnlyUnzip已经运行了一个实例，请勿重复运行。')
-    messagebox.exec()
-    sys.exit(1)
-
-
-def set_working_directory_to_exe_path():
-    """设置工作目录为程序所在目录，防止拖入文件/命令行启动时程序工作目录错误"""
-    print('工作路径测试')
-    print('sys.argv', sys.argv)
-    print('sys.executable', sys.executable)
-    print('__file__', __file__)
-    print('工作路径测试完成')
-
-    exe_path = sys.argv[0]
-    exe_parent = os.path.dirname(exe_path)
-    os.chdir(exe_parent)
-    print(f'设置工作路径为{exe_parent}')
-
-
-if __name__ == "__main__":
+def main(argv: Sequence[str] | None = None) -> int:
+    """解析参数 -> 切换工作目录 -> 启动界面。"""
+    paths = parse_cmd_paths(argv)
     set_working_directory_to_exe_path()
 
-    if not lzytools.common.check_mutex('OnlyUnzip'):  # 互斥体检查（单个实例）
-        load_app(paths_cmd)
-    else:
-        if not paths_cmd:  # 重复打开，并且没有传参，则进行提示
-            show_dup_info()
-        else:  # 否则将参数传递给程序
-            send_args(paths_cmd)
+    load_app(paths)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -9,3 +9,9 @@ password_output.txt
 /history.txt
 /history_cache/
 /.idea/
+__pycache__/
+*.pyc
+/OnlyUnzip.exe
+nuitka-crash-report.xml
+/dist/
+/build/
